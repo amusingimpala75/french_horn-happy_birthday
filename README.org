@@ -1,0 +1,14 @@
+#+TITLE: French Horn in F parts for Happy Birthday
+
+My mom is a horn player, and mentioned it would be nice to have Happy Birthday in each key
+since the orchestra plays it in a different key each time, which makes the transpositions
+a bit annoying. Seeing as mother's day is coming up, I figured I would make this to help her.
+It is, of course, licensed into the public domain with the CC0 license.
+
+* Building
+You can build this into a pdf with =nix build=, as the =result= is the pdf.
+
+If you wish to build manually, you can install =lilypond= (optionall in the Nix dev shell) and run
+=lilypond music.ly= which should produce =music.pdf=.
+
+There should also be a compilation in the Releases section on GitHub.

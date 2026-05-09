@@ -1,5 +1,6 @@
-\version "2.26.0"
+%c This work is marked CC0 1.0. To view a copy of this mark, visit https://creativecommons.org/publicdomain/zero/1.0/
 
+\version "2.26.0"
 
 %\include "example-header.ily"
 \header {
